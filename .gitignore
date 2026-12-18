@@ -215,3 +215,7 @@ webapp/frontend/dist/
 # nilai ini diisi lewat dashboard (Settings > Secrets), bukan berkas ini.
 .streamlit/secrets.toml
 **/.streamlit/secrets.toml
+
+
+# oh-my-claudecode
+.omc
